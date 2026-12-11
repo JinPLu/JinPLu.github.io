@@ -15,13 +15,13 @@ Then visit `http://127.0.0.1:4173/`.
 
 ## Contents
 
-- `index.html` - single-page academic homepage draft.
+- `index.html` / `zh.html` - bilingual English and Simplified Chinese academic homepage pages.
 - `assets/css/styles.css` - Hankai Liu-inspired blue-gray academic style, compact sidebar, and paper-box publication rows.
 - `assets/img/profile.jpg` - resized profile photo generated from `../figure/me.jpg`.
 - `assets/papers/` - original public arXiv TeX source figure assets plus full-page preview images.
 - `docs/jinpeng-lu-cv-cn.pdf` - public Chinese CV PDF matching the application version, with private phone and QR-code contact details omitted.
 - `docs/jinpeng-lu-cv-en.pdf` - public English CV PDF matching the application version, with private phone and QR-code contact details omitted.
-- `tools/update_scholar_metrics.py` - updates the static Google Scholar citation badges in `index.html`.
+- `tools/update_scholar_metrics.py` - updates the static Google Scholar citation badges in `index.html` and `zh.html`.
 - `.github/workflows/update-scholar-metrics.yml` - scheduled GitHub Actions workflow for the published Pages repository.
 
 ## Scholar Metrics
