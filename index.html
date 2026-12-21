@@ -113,32 +113,29 @@
           <h2>👨‍🎓 About Me</h2>
           <div class="about-copy">
             <p>
-              I am an M.S. student in Information and Communication Engineering at the
-              <a href="https://www.ustc.edu.cn/" target="_blank" rel="noopener">University of Science and Technology of China</a>,
-              enrolled in 2025, and received my B.S. in Data Science and Big Data Technology, ranking in the top 10%, from
-              <a href="https://www.hitsz.edu.cn/" target="_blank" rel="noopener">Harbin Institute of Technology, Shenzhen</a>.
+              I’m a master’s student in Information and Communication Engineering at the <a href="https://www.ustc.edu.cn/" target="_blank" rel="noopener">University of Science and Technology of China</a>. I expect to graduate in June 2028. I received my B.S. in Data Science and Big Data Technology from <a href="https://www.hitsz.edu.cn/" target="_blank" rel="noopener">Harbin Institute of Technology, Shenzhen</a>.
             </p>
             <p>
-              My research specializes in <strong>video generation and world models</strong>, focusing on long multi-shot consistency, context and memory management, camera-controlled dynamics, and diagnostic benchmarks. I also extend this line of work to <strong>embodied multimodal understanding and generation</strong>, covering VLM/VLA internal representation and attention diagnostics, multi-source data pipelines, and unified video-action generation.
+              I study <strong>video generation and world models</strong>. I’m interested in memory, camera control and consistency across shots in long videos, and in how video models track changes in objects over time. I also study how embodied agents use vision and language to generate actions.
             </p>
             <p>
-              As first author, I proposed <a href="https://jinplu.github.io/CaT-Movie/" target="_blank" rel="noopener">CaT-Movie</a> with <a href="https://huggingface.co/datasets/JinPLU/CaT-MBench" target="_blank" rel="noopener">CaT-MBench</a> and <a href="https://jinplu.github.io/WRBench/" target="_blank" rel="noopener">WRBench</a>, accepted to the AAAI 2027 Main Track, and published VeloxSeg at ICLR 2026 and H2ASeg at MICCAI 2024 as an early top-11% acceptance. At X-Humanoid, I led camera-controlled video generation and video world model benchmarking. My collaborative work also appears at EMNLP 2026 and in <em>Medical Image Analysis</em> 2025.
+              My recent work includes <a href="https://jinplu.github.io/CaT-Movie/" target="_blank" rel="noopener">CaT-Movie</a>, a framework for generating long multi-shot videos, and <a href="https://jinplu.github.io/WRBench/" target="_blank" rel="noopener">WRBench</a> (AAAI 2027), a benchmark for video world models. My earlier research on efficient 3D vision and medical image segmentation appeared at ICLR 2026 and MICCAI 2024.
             </p>
-            <p class="current-focus">I am <strong>available immediately</strong> for <strong>full-time research internships in video generation and embodied foundation models</strong> across pre-training, post-training/RL, and evaluation, and warmly welcome research collaborations. View my <a href="docs/jinpeng-lu-cv-en.pdf" target="_blank" rel="noopener">English CV</a> / <a href="docs/jinpeng-lu-cv-cn.pdf" target="_blank" rel="noopener">Chinese CV</a> or <a href="mailto:jinplu@mail.ustc.edu.cn">email me</a>.</p>
+            <p class="current-focus">I’m <strong>available immediately</strong> for <strong>full-time research internships in video generation and embodied foundation models</strong>. I also welcome research collaborations. View my <a href="docs/jinpeng-lu-cv-en.pdf" target="_blank" rel="noopener">English CV</a> / <a href="docs/jinpeng-lu-cv-cn.pdf" target="_blank" rel="noopener">Chinese CV</a> or <a href="mailto:jinplu@mail.ustc.edu.cn">email me</a>.</p>
           </div>
 
           <ul class="quick-facts" aria-label="Research interests">
             <li>
               <strong>Video &amp; World Models</strong>
-              <span>Long multi-shot video generation, context/memory management, camera-controlled dynamics, and diagnostic world-model evaluation in CaT-Movie and WRBench.</span>
+              <span>Preserving character identity across cuts and tracking how objects change off screen.</span>
             </li>
             <li>
               <strong>Embodied AI &amp; VLA Analysis</strong>
-              <span>VLM/VLA representation probing and causal attention-intervention diagnostics, multi-source data curation, and unified video-action generation in VLA-Trace and Pelican-Unify 1.0.</span>
+              <span>Tracing how visual cues and language instructions shape robot actions.</span>
             </li>
             <li>
               <strong>Efficient 3D Representation</strong>
-              <span>Compact 3D perception via JL-guided grouped convolutions, paired-window cross-modal attention, and Gram-matrix spatially decoupled distillation in VeloxSeg and H2ASeg.</span>
+              <span>Reducing compute and memory costs in 3D medical segmentation with compact networks and knowledge distillation.</span>
             </li>
           </ul>
         </section>
@@ -162,23 +159,12 @@
           <div class="section-heading">
             <h2>💼 Internship Experience</h2>
           </div>
-          <h3 class="internship-company">Beijing Innovation Center of Humanoid Robotics (X-Humanoid), UBTECH</h3>
+          <h3 class="internship-company">Beijing Innovation Center of Humanoid Robotics (X-Humanoid, UBTECH)</h3>
           <p class="internship-meta"><span>Large Model Algorithm Intern</span> <span>Embodied World Model Team</span> <span>Beijing</span> <span>Nov 2025 – Nov 2026</span></p>
-          <h4><a href="https://jinplu.github.io/WRBench/" target="_blank" rel="noopener">WRBench: Off-Screen State Tracking in Video World Models</a> <span>Feb. to Jul. 2026</span></h4>
           <ul class="experience-details">
-            <li><strong>Motivation.</strong> Can a video model track changes while an object is out of view? Led the design of 100 tests across 25 scene families by varying object displacement and state changes.</li>
-            <li><strong>Evaluation.</strong> Checked visibility with VGGT-Ω, DINOv2 and Qwen3-VL, then scored final states with Qwen3.5.</li>
-            <li><strong>Findings.</strong> Across 9,600 videos from 23 model configurations in four families, reference videos and geometry caches improved target reappearance rates but did not consistently lead on position and state accuracy.</li>
-          </ul>
-          <h4><a href="https://aclanthology.org/2026.emnlp-main.2076/" target="_blank" rel="noopener">VLA-Trace: From Representations to Robot Actions</a> <span>Mar. to Jun. 2026</span></h4>
-          <ul class="experience-details">
-            <li><strong>Representation analysis.</strong> Co-designed probes and attention interventions to test how visual features affect robot actions.</li>
-          </ul>
-          <h4>Camera-Controlled Video Generation <span>Dec. 2025 to Mar. 2026</span></h4>
-          <ul class="experience-details">
-            <li><strong>Motivation.</strong> Tested how to follow a specified camera path while preserving natural object motion.</li>
-            <li><strong>Tools and responsibilities.</strong> Independently handled data preparation and training. Estimated poses with ViPE, removed camera cues from captions and implemented Plücker ray inputs and layer-wise relative pose conditioning in Wan2.2-TI2V-5B.</li>
-            <li><strong>Findings.</strong> Visual comparisons showed better camera tracking but less natural motion with synthetic data. Real footage showed the opposite trade-off. This motivated WRBench.</li>
+            <li><strong>Video generation.</strong> Independently developed a camera-controlled video generation prototype, from video processing and camera pose estimation to training and comparative experiments.</li>
+            <li><strong>World model evaluation.</strong> Led the design of <a href="https://jinplu.github.io/WRBench/" target="_blank" rel="noopener">WRBench</a>, built the evaluation system and analyzed the results. My first-author paper was accepted to the <strong>AAAI 2027 Main Track</strong>.</li>
+            <li><strong>Embodied AI.</strong> Co-designed representation analyses and attention interventions for <a href="https://aclanthology.org/2026.emnlp-main.2076/" target="_blank" rel="noopener">VLA-Trace</a>, published in the <strong>EMNLP 2026 main conference</strong> proceedings.</li>
           </ul>
         </section>
 
