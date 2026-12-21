@@ -19,7 +19,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <link rel="stylesheet" href="assets/css/styles.css?v=20261122-bilingual">
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261221">
   </head>
   <body>
     <header class="site-header" id="site-header">
@@ -64,6 +64,18 @@
             <li>
               <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
               <span>B.S. Data Science, <a href="https://www.hitsz.edu.cn/" target="_blank" rel="noopener">HIT Shenzhen</a></span>
+            </li>
+            <li>
+              <i class="fa-solid fa-cake-candles" aria-hidden="true"></i>
+              <span>Age 24 (born December 2002)</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-house" aria-hidden="true"></i>
+              <span>Hometown: Zhongshan, Guangdong, China</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-phone" aria-hidden="true"></i>
+              <a href="tel:+8613112992677">+86 131-1299-2677</a>
             </li>
             <li>
               <i class="fa-solid fa-envelope" aria-hidden="true"></i>
@@ -112,7 +124,7 @@
             <p>
               As first author, I proposed <a href="https://jinplu.github.io/CaT-Movie/" target="_blank" rel="noopener">CaT-Movie</a> with <a href="https://huggingface.co/datasets/JinPLU/CaT-MBench" target="_blank" rel="noopener">CaT-MBench</a> and <a href="https://jinplu.github.io/WRBench/" target="_blank" rel="noopener">WRBench</a>, accepted to the AAAI 2027 Main Track, and published VeloxSeg at ICLR 2026 and H2ASeg at MICCAI 2024 as an early top-11% acceptance. At X-Humanoid, I led camera-controlled video generation and video world model benchmarking. My collaborative work also appears at EMNLP 2026 and in <em>Medical Image Analysis</em> 2025.
             </p>
-            <p class="current-focus">I am <strong>available immediately</strong> for full-time research internships on core <strong>video generation and embodied foundation model teams</strong> across pre-training, post-training/RL, and evaluation, and warmly welcome research collaborations. View my <a href="docs/jinpeng-lu-cv-en.pdf" target="_blank" rel="noopener">English CV</a> / <a href="docs/jinpeng-lu-cv-cn.pdf" target="_blank" rel="noopener">Chinese CV</a> or <a href="mailto:jinplu@mail.ustc.edu.cn">email me</a>.</p>
+            <p class="current-focus">I am <strong>available immediately</strong> for <strong>full-time research internships in video generation and embodied foundation models</strong> across pre-training, post-training/RL, and evaluation, and warmly welcome research collaborations. View my <a href="docs/jinpeng-lu-cv-en.pdf" target="_blank" rel="noopener">English CV</a> / <a href="docs/jinpeng-lu-cv-cn.pdf" target="_blank" rel="noopener">Chinese CV</a> or <a href="mailto:jinplu@mail.ustc.edu.cn">email me</a>.</p>
           </div>
 
           <ul class="quick-facts" aria-label="Research interests">
@@ -148,22 +160,30 @@
 
         <section id="experience" class="section reveal-item">
           <div class="section-heading">
-            <h2>💼 Experience</h2>
+            <h2>💼 Internship Experience</h2>
           </div>
-          <div class="timeline">
-            <article class="timeline-item">
-              <div class="timeline-date">2025.11 - 2026.11</div>
-              <div>
-                <h3>Beijing Innovation Center of Humanoid Robotics · X-Humanoid</h3>
-                <p>Large Model Algorithm Intern, Embodied World Model Team, Beijing.</p>
-                <ul class="experience-details">
-                  <li><strong>WRBench Video World Model Benchmark (AAAI 2027 Main Track First Author):</strong> Built the look-away-and-return diagnostic benchmark <a href="https://jinplu.github.io/WRBench/" target="_blank" rel="noopener">WRBench</a> testing whether video generators behave as world simulators or renderers across 25 scenes, 100 2×2 relocation/state cases, 4 camera interfaces, and 4 view-synthesis paradigms over 23 models and 9,600 videos, with an open-weight gated evaluation chain calibrated on 4,302 human judgments over 1,741 video pairs (Spearman ρ 0.54–0.71).</li>
-                  <li><strong>Camera-Controlled Video Generation (Sole Owner):</strong> Built a multi-source natural and embodied pose pipeline using ViPE normalized trajectories and stripped camera-motion captions to eliminate text shortcuts; implemented Plücker-ray and layer-wise relative-pose conditioning on Wan2.2-TI2V-5B across frozen, full fine-tuning, and mixed-data regimes, diagnosing the synthetic pose-control vs. real motion-fidelity trade-off that motivated WRBench.</li>
-                  <li><strong>Embodied Multimodal Understanding &amp; Generation:</strong> Contributed to VLM/VLA representation probing and causal attention-intervention design for EMNLP 2026 paper <a href="https://aclanthology.org/2026.emnlp-main.2076/" target="_blank" rel="noopener">VLA-Trace</a>, and built multi-source embodied data curation pipelines for <a href="https://arxiv.org/abs/2605.15153" target="_blank" rel="noopener">Pelican-Unify 1.0</a> supporting unified understanding, reasoning, and joint video-action generation.</li>
-                </ul>
-              </div>
-            </article>
-          </div>
+          <h3 class="internship-company">Beijing Innovation Center of Humanoid Robotics (X-Humanoid), UBTECH</h3>
+          <p class="internship-meta"><span>Large Model Algorithm Intern</span> <span>Embodied World Model Team</span> <span>Beijing</span> <span>Nov 2025 – Nov 2026</span></p>
+          <h4><a href="https://jinplu.github.io/WRBench/" target="_blank" rel="noopener">WRBench: Off-Screen State Tracking in Video World Models</a> <span>Feb. to Jul. 2026</span></h4>
+          <ul class="experience-details">
+            <li><strong>Motivation.</strong> Can a video model track changes while an object is out of view? Led the design of 100 tests across 25 scenes by varying both camera movement and object state.</li>
+            <li><strong>Evaluation.</strong> Checked visibility with VGGT-Ω, DINOv2 and Qwen3-VL, then scored final states with Qwen3.5.</li>
+            <li><strong>Findings.</strong> Across 9,600 videos from 23 models in four families, reference videos and geometry caches improved target reappearance rates without improving final-state accuracy.</li>
+          </ul>
+          <h4><a href="https://aclanthology.org/2026.emnlp-main.2076/" target="_blank" rel="noopener">VLA-Trace: From Representations to Robot Actions</a> <span>Mar. to Jun. 2026</span></h4>
+          <ul class="experience-details">
+            <li><strong>Representation analysis.</strong> Co-designed probes and attention interventions to test how visual features affect robot actions.</li>
+          </ul>
+          <h4><a href="https://arxiv.org/abs/2605.15153" target="_blank" rel="noopener">Pelican-Unify 1.0: Multimodal Training Data</a> <span>Nov. 2025 to Jun. 2026</span></h4>
+          <ul class="experience-details">
+            <li><strong>Data engineering.</strong> Cleaned and processed multiple robotics datasets for joint prediction of future video and robot actions.</li>
+          </ul>
+          <h4>Camera-Controlled Video Generation <span>Dec. 2025 to Mar. 2026</span></h4>
+          <ul class="experience-details">
+            <li><strong>Motivation.</strong> Tested how to follow a specified camera path while preserving natural object motion.</li>
+            <li><strong>Tools and responsibilities.</strong> Independently handled data preparation and training. Estimated poses with ViPE, removed camera cues from captions and implemented Plücker ray inputs and layer-wise relative pose conditioning in Wan2.2-TI2V-5B.</li>
+            <li><strong>Findings.</strong> Visual comparisons showed better camera tracking but less natural motion with synthetic data. Real footage showed the opposite trade-off. This motivated WRBench.</li>
+          </ul>
         </section>
 
         <section id="publications" class="section reveal-item">
@@ -228,7 +248,7 @@
                     </div>
                     <ul class="pub-summary" aria-label="Project summary">
                       <li><strong>Question:</strong> Do video generators simulate a persistent evolving world or merely render views—when the camera looks away and returns, do out-of-view events continue unfolding to the right endpoint?</li>
-                      <li><strong>Approach:</strong> Evaluates 23 models and 9,600 videos across a 2×2 relocation/state suite (25 scene families, 100 cases), 4 native camera interfaces, and 4 view-synthesis paradigms using an open-weight gated chain (VGGT-Ω, DINOv2, Qwen3-VL re-observation gating, Qwen3.5 bidirectional probing) calibrated on 4,302 human judgments over 1,741 video pairs (Spearman ρ 0.54–0.71).</li>
+                      <li><strong>Approach:</strong> Evaluates 23 models and 9,600 videos across a 2×2 relocation/state suite (25 scene families, 100 cases), 4 native camera interfaces, and 4 view-synthesis paradigms using an open-weight gated chain (VGGT-Ω, DINOv2, Qwen3-VL re-observation gating, Qwen3.5 bidirectional probing) validated against human judgments (Spearman ρ 0.54–0.71).</li>
                       <li><strong>Finding:</strong> Reversing yaw leaks into event evolution, state changes lower visible spatial consistency across all 23 configurations, source-video and geometry-cache access gains do not transfer to endpoint correctness, and Wan-Fun upgrades mainly improve visible quality over persistent state.</li>
                     </ul>
                     <div class="pub-links">

@@ -1299,13 +1299,74 @@ h2 {
   margin: 0;
 }
 
+.internship-company {
+  margin: 0 0 0.25rem;
+  color: var(--heading);
+  font-size: 1.1rem;
+  text-wrap: balance;
+  text-align: center;
+}
+
+.internship-meta {
+  margin: 0 0 1.25rem;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.internship-meta span {
+  display: inline-block;
+}
+
+.internship-meta span + span::before {
+  content: "·";
+  margin: 0 0.35rem;
+}
+
+#experience h4 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.2rem 1rem;
+  margin: 1.15rem 0 0;
+  font-size: 1.04rem;
+  line-height: 1.35;
+  color: var(--heading);
+}
+
+#experience h4 a {
+  color: inherit;
+  min-width: 0;
+}
+
+#experience h4 span,
+.internship-meta {
+  font-size: 0.94rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+
 .experience-details {
-  margin: 0.55rem 0 0;
+  margin: 0.32rem 0 0;
   padding-left: 1.15rem;
 }
 
-.experience-details li + li {
-  margin-top: 0.45rem;
+.experience-details li::marker {
+  color: var(--focus-ink);
+}
+
+@media (max-width: 680px) {
+  #experience h4 {
+    flex-direction: column;
+  }
+
+  .internship-meta span:nth-child(-n+2) {
+    display: block;
+  }
+
+  .internship-meta span:nth-child(-n+3)::before {
+    content: none;
+  }
 }
 
 .visitor-panel {
@@ -1666,5 +1727,11 @@ h2 {
 
   .pub-links {
     gap: 0.28rem 0.55rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .profile-links {
+    grid-template-columns: minmax(0, 1fr);
   }
 }

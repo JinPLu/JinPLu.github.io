@@ -19,7 +19,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <link rel="stylesheet" href="assets/css/styles.css?v=20261122-bilingual">
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261221">
   </head>
   <body>
     <header class="site-header" id="site-header">
@@ -64,6 +64,18 @@
             <li>
               <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
               <span><a href="https://www.hitsz.edu.cn/" target="_blank" rel="noopener">哈尔滨工业大学（深圳）</a> · 数据科学本科</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-cake-candles" aria-hidden="true"></i>
+              <span>24 岁（2002 年 12 月出生）</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-house" aria-hidden="true"></i>
+              <span>籍贯：广东省中山市</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-phone" aria-hidden="true"></i>
+              <a href="tel:+8613112992677">+86 131-1299-2677</a>
             </li>
             <li>
               <i class="fa-solid fa-envelope" aria-hidden="true"></i>
@@ -147,20 +159,28 @@
           <div class="section-heading">
             <h2>💼 实习经历</h2>
           </div>
-          <div class="timeline">
-            <article class="timeline-item">
-              <div class="timeline-date">2025.11 - 2026.11</div>
-              <div>
-                <h3>北京人形机器人创新中心 · X-Humanoid</h3>
-                <p>大模型算法实习生，具身智能世界模型算法团队 · 北京</p>
-                <ul class="experience-details">
-                  <li><strong>WRBench 视频世界模型高难评测 Benchmark（AAAI 2027 Main Track 第一作者）：</strong>针对现有指标难判离屏事件是否真实演化的痛点，提出区分“世界模拟器”与“渲染器”的移镜再回看基准 <a href="https://jinplu.github.io/WRBench/" target="_blank" rel="noopener">WRBench</a>，覆盖 25 场景 100 个 2×2 位移/状态用例、4 类相机接口与 4 类生成范式共 23 个模型、9,600 段视频，构建全开源门控评测链并经 1,741 对视频、4,302 条人工标注校准（Spearman ρ 0.54–0.71）。</li>
-                  <li><strong>相机可控视频生成（独立负责）：</strong>搭建多源自然与具身视频位姿管线，用 ViPE 补全归一化相机轨迹并清洗运镜文本消除文本捷径；在 Wan2.2-TI2V-5B 上实现 Plücker 射线与逐层相对位姿注入，对比冻结主干、全参微调与混合数据训练，定位仿真运镜准与真实动态自然的核心权衡，直接驱动 WRBench 立项。</li>
-                  <li><strong>具身多模态理解与生成合作：</strong>参与 EMNLP 2026 论文 <a href="https://aclanthology.org/2026.emnlp-main.2076/" target="_blank" rel="noopener">VLA-Trace</a> 的 VLM/VLA 内部表征探针与注意力干预方案设计，并负责 <a href="https://arxiv.org/abs/2605.15153" target="_blank" rel="noopener">Pelican-Unify 1.0</a> 多源具身数据清洗与处理管线，支撑统一理解、推理与视频-动作联合生成训练。</li>
-                </ul>
-              </div>
-            </article>
-          </div>
+          <h3 class="internship-company">北京人形机器人创新中心 X-Humanoid，UBTECH</h3>
+          <p class="internship-meta"><span>大模型算法实习生</span> <span>具身智能世界模型算法团队</span> <span>北京</span> <span>2025.11 至 2026.11</span></p>
+          <h4><a href="https://jinplu.github.io/WRBench/" target="_blank" rel="noopener">WRBench：视频世界模型的离屏状态评测</a> <span>2026.02 至 2026.07</span></h4>
+          <ul class="experience-details">
+            <li><strong>背景与动机：</strong>目标重新入镜后，模型能否正确还原它在画外发生的变化？主导设计“移镜再回看”基准，交叉控制相机位移和物体状态，在 25 个场景构造 100 个用例。</li>
+            <li><strong>评测方法：</strong>用 VGGT-Ω、DINOv2 和 Qwen3-VL 判断目标是否重现，再用 Qwen3.5 评估最终状态，并以人工判断验证。</li>
+            <li><strong>实验发现：</strong>评测 23 个模型的 9,600 段视频，发现参考视频与几何缓存提高了重现率，但未改善最终状态准确率。</li>
+          </ul>
+          <h4><a href="https://aclanthology.org/2026.emnlp-main.2076/" target="_blank" rel="noopener">VLA-Trace：具身模型的表征与行为分析</a> <span>2026.03 至 2026.06</span></h4>
+          <ul class="experience-details">
+            <li><strong>表征分析：</strong>参与设计表征探针与注意力干预实验，检验模型内部可解码的视觉信息是否影响机器人的闭环动作决策。</li>
+          </ul>
+          <h4><a href="https://arxiv.org/abs/2605.15153" target="_blank" rel="noopener">Pelican-Unify 1.0：具身多模态训练数据处理</a> <span>2025.11 至 2026.06</span></h4>
+          <ul class="experience-details">
+            <li><strong>数据工程：</strong>负责清洗和处理多源具身数据，支持未来视频与机器人动作的联合生成训练。</li>
+          </ul>
+          <h4>相机可控视频生成：轨迹控制与场景动态 <span>2025.12 至 2026.03</span></h4>
+          <ul class="experience-details">
+            <li><strong>背景与动机：</strong>研究如何让生成视频遵循指定相机轨迹，同时保持场景中物体运动自然。</li>
+            <li><strong>技术栈与职责：</strong>独立负责数据处理和模型训练。用 ViPE 补全轨迹，移除文本中的运镜提示，在 Wan2.2-TI2V-5B 上分别实现输入端 Plücker 射线编码和逐层相对位姿注入。</li>
+            <li><strong>实验发现：</strong>目视对比发现，仿真数据下轨迹更准，真实数据下物体运动更自然。这一观察促成了 WRBench 的设计。</li>
+          </ul>
         </section>
 
         <section id="publications" class="section reveal-item">
@@ -225,7 +245,7 @@
                     </div>
                     <ul class="pub-summary" aria-label="论文摘要">
                       <li><strong>问题：</strong>视频生成模型究竟是在模拟持续演化的世界，还是仅按视角渲染画面？当镜头移开再回来时，目标在离屏期间是否沿原事件继续演化？</li>
-                      <li><strong>方法：</strong>设计 2×2 位移/状态事件套件（25 场景家族、100 用例），统一适配 4 类相机接口并覆盖 4 类视图合成范式（23 配置、9,600 视频），以 VGGT-Ω、DINOv2、Qwen3-VL 重现门控与 Qwen3.5 正反问句概率构建全开源门控评测链，经 1,741 对视频、4,302 条人工判断校准（Spearman ρ 0.54–0.71）。</li>
+                      <li><strong>方法：</strong>设计 2×2 位移/状态事件套件（25 场景家族、100 用例），统一适配 4 类相机接口并覆盖 4 类视图合成范式（23 配置、9,600 视频），以 VGGT-Ω、DINOv2、Qwen3-VL 重现门控与 Qwen3.5 正反问句概率构建全开源门控评测链，以人工判断验证（Spearman ρ 0.54–0.71）。</li>
                       <li><strong>发现：</strong>反转运镜方向会扰动事件演化，状态变化导致全部 23 个配置可见空间一致性下降；参考视频与几何缓存虽大幅提高重现率，却未转化为更高终点正确率，Wan-Fun 扩参与升级主要改善可见质量而非持久状态。</li>
                     </ul>
                     <div class="pub-links">
@@ -699,7 +719,7 @@
             <article class="timeline-item">
               <div class="timeline-date">2025.09 - 2028.06</div>
               <div>
-                <h3>中国科学技术大学</h3>
+                <h3>中国科学技术大学（推免）</h3>
                 <p>信息与通信工程硕士，预计 2028 年 6 月毕业。</p>
               </div>
             </article>
