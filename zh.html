@@ -19,7 +19,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <link rel="stylesheet" href="assets/css/styles.css?v=20261221">
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261221-research">
   </head>
   <body>
     <header class="site-header" id="site-header">
@@ -40,10 +40,12 @@
         <div class="nav-links" id="primary-navigation">
           <a href="#about">简介</a>
           <a href="#news">动态</a>
-          <a href="#experience">经历</a>
-          <a href="#publications">论文</a>
-          <a href="#tools">开源</a>
           <a href="#education">教育</a>
+          <a href="#experience">实习</a>
+          <a href="#research">科研</a>
+          <a href="#publications">论文</a>
+          <a href="#skills">技能</a>
+          <a href="#tools">开源</a>
           <a href="#visitors">访客</a>
         </div>
       </nav>
@@ -59,11 +61,11 @@
           <ul class="profile-links" aria-label="个人链接">
             <li>
               <i class="fa-solid fa-school" aria-hidden="true"></i>
-              <span>中国科学技术大学 · 信息与通信工程硕士</span>
+              <span>中国科学技术大学，信息与通信工程硕士</span>
             </li>
             <li>
               <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
-              <span><a href="https://www.hitsz.edu.cn/" target="_blank" rel="noopener">哈尔滨工业大学（深圳）</a> · 数据科学本科</span>
+              <span><a href="https://www.hitsz.edu.cn/" target="_blank" rel="noopener">哈尔滨工业大学（深圳）</a>，数据科学本科</span>
             </li>
             <li>
               <i class="fa-solid fa-cake-candles" aria-hidden="true"></i>
@@ -112,32 +114,10 @@
         <section id="about" class="section about-section">
           <h2>👨‍🎓 个人简介</h2>
           <div class="about-copy">
-            <p>
-              我是<a href="https://www.ustc.edu.cn/" target="_blank" rel="noopener">中国科学技术大学</a> 2025 级信息与通信工程专业硕士研究生，本科毕业于<a href="https://www.hitsz.edu.cn/" target="_blank" rel="noopener">哈尔滨工业大学（深圳）</a>数据科学与大数据技术专业，综合排名前 10%。
-            </p>
-            <p>
-              我的研究聚焦<strong>视频生成与世界模型核心研发</strong>，重点攻关长时多镜头一致性、上下文记忆管理、相机可控动态与高难度评测 Benchmark，同时延伸至<strong>具身多模态理解与生成</strong>，涵盖 VLM/VLA 内部表征与注意力诊断、多源数据管线及视频-动作联合生成。
-            </p>
-            <p>
-              我以第一作者提出了 <a href="https://jinplu.github.io/CaT-Movie/" target="_blank" rel="noopener">CaT-Movie</a>、<a href="https://huggingface.co/datasets/JinPLU/CaT-MBench" target="_blank" rel="noopener">CaT-MBench</a> 与 <a href="https://jinplu.github.io/WRBench/" target="_blank" rel="noopener">WRBench</a>，其中 WRBench 获 AAAI 2027 Main Track 录用，另有第一作者论文发表于 ICLR 2026（VeloxSeg）与 MICCAI 2024（H2ASeg，前 11% 提前录用）。在北京人形机器人创新中心实习期间，我独立负责相机可控视频生成与视频世界模型高难评测研究，合作成果亦发表于 EMNLP 2026 与 <em>Medical Image Analysis</em> 2025。
-            </p>
-            <p class="current-focus">我目前<strong>随时可到岗</strong>，期待加入<strong>视频生成与具身核心基模研发团队</strong>开展全职研究实习（预训练、后训练/RL 与评测），也欢迎志同道合的学者、工程师与同学邮件交流科研合作。查看我的<a href="docs/jinpeng-lu-cv-cn.pdf" target="_blank" rel="noopener">中文简历</a> / <a href="docs/jinpeng-lu-cv-en.pdf" target="_blank" rel="noopener">英文简历</a>，或直接<a href="mailto:jinplu@mail.ustc.edu.cn">邮件联系</a>。</p>
+            <p>我是<a href="https://www.ustc.edu.cn/">中国科学技术大学</a>信息与通信工程硕士研究生，预计 2028 年 6 月毕业。我的研究聚焦<strong>视频生成与世界模型</strong>，尤其关注跨镜头一致性、相机控制，以及视频基模预训练与强化学习后训练。</p>
+            <p>我在 <a href="#cat-movie">CaT-Movie</a> 中研究如何让角色在切镜后保持一致，在 <a href="#wrbench">WRBench</a> 中评测镜头移开后物体的状态能否继续演化。我以第一作者或共同第一作者发表或公开了 <a href="#publications">5 篇论文</a>，包括 AAAI、ICLR 和 MICCAI 的工作。</p>
+            <p class="current-focus">我正在寻找<strong>视频生成与具身智能基础模型研发方向的全职研究实习</strong>，<strong>随时可到岗</strong>。欢迎联系我讨论实习或科研合作。查看我的<a href="docs/jinpeng-lu-cv-cn.pdf" target="_blank" rel="noopener">中文简历</a> / <a href="docs/jinpeng-lu-cv-en.pdf" target="_blank" rel="noopener">英文简历</a>，或直接<a href="mailto:jinplu@mail.ustc.edu.cn">邮件联系</a>。</p>
           </div>
-
-          <ul class="quick-facts" aria-label="研究方向">
-            <li>
-              <strong>视频生成与世界模型</strong>
-              <span>围绕 CaT-Movie 与 WRBench 开展长时多镜头视频生成、上下文记忆管理、相机可控动态与高难度世界模型评测。</span>
-            </li>
-            <li>
-              <strong>具身智能与 VLA 分析</strong>
-              <span>围绕 VLA-Trace 与 Pelican-Unify 1.0 开展 VLM/VLA 内部表征探针与注意力干预诊断、多源数据管线与视频-动作联合生成。</span>
-            </li>
-            <li>
-              <strong>高效三维视觉表征</strong>
-              <span>围绕 VeloxSeg 与 H2ASeg 开展 JL 引理轻量化三维算子、成对窗口跨模态注意力与 Gram 矩阵空间解耦知识蒸馏。</span>
-            </li>
-          </ul>
         </section>
 
         <section id="news" class="section reveal-item">
@@ -146,41 +126,102 @@
           </div>
           <ul class="news-list">
             <li><time>2026.12</time><span>第一作者论文 <strong><a href="https://arxiv.org/abs/2606.20545" target="_blank" rel="noopener">Current World Models Lack a Persistent State Core</a></strong> 及其基准 <a href="https://jinplu.github.io/WRBench/" target="_blank" rel="noopener">WRBench</a> 获 AAAI 2027 Main Track 录用。</span></li>
-            <li><time>2026.11</time><span>以第一作者发布长时多镜头视频生成论文 <strong><a href="https://arxiv.org/abs/2611.25620" target="_blank" rel="noopener">CaT-Movie</a></strong> 与 <a href="https://jinplu.github.io/CaT-Movie/" target="_blank" rel="noopener">项目主页</a>，同步开源全局规划器、5B 渲染权重（含 CaT-MBench 达 0.612 的 <strong>v1.1</strong> 版本）、20.2 万镜头 704p latent 缓存、<a href="https://huggingface.co/datasets/JinPLU/CaT-Movie-Data" target="_blank" rel="noopener">CaT-Movie-Data</a> 与 <a href="https://huggingface.co/datasets/JinPLU/CaT-MBench" target="_blank" rel="noopener">CaT-MBench</a>。</span></li>
+            <li><time>2026.11</time><span>以第一作者身份发布长时多镜头视频生成论文 <strong><a href="https://arxiv.org/abs/2611.25620" target="_blank" rel="noopener">CaT-Movie</a></strong> 与 <a href="https://jinplu.github.io/CaT-Movie/" target="_blank" rel="noopener">项目主页</a>，同步开源全局规划器、5B 渲染权重（含 CaT-MBench 达 0.612 的 <strong>v1.1</strong> 版本）、20.2 万镜头 704p latent 缓存、<a href="https://huggingface.co/datasets/JinPLU/CaT-Movie-Data" target="_blank" rel="noopener">CaT-Movie-Data</a> 与 <a href="https://huggingface.co/datasets/JinPLU/CaT-MBench" target="_blank" rel="noopener">CaT-MBench</a>。</span></li>
             <li><time>2026.08</time><span>合作论文 <strong><a href="https://aclanthology.org/2026.emnlp-main.2076/" target="_blank" rel="noopener">VLA-Trace</a></strong> 获 EMNLP 2026 录用。</span></li>
-            <li><time>2026.06</time><span>以第一作者发布视频世界模型评测论文 <strong><a href="https://arxiv.org/abs/2606.20545" target="_blank" rel="noopener">Current World Models Lack a Persistent State Core</a></strong>，推出基准 <a href="https://jinplu.github.io/WRBench/" target="_blank" rel="noopener">WRBench</a>。</span></li>
+            <li><time>2026.06</time><span>以第一作者身份发布视频世界模型评测论文 <strong><a href="https://arxiv.org/abs/2606.20545" target="_blank" rel="noopener">Current World Models Lack a Persistent State Core</a></strong>，推出基准 <a href="https://jinplu.github.io/WRBench/" target="_blank" rel="noopener">WRBench</a>。</span></li>
             <li><time>2026.05</time><span>合作发布 <strong><a href="https://arxiv.org/abs/2605.30117" target="_blank" rel="noopener">VLA-Trace</a></strong> 与 <strong><a href="https://arxiv.org/abs/2605.15153" target="_blank" rel="noopener">Pelican-Unify 1.0</a></strong>，分别聚焦 VLA 表征追踪与统一视频-动作生成。</span></li>
             <li><time>2026.01</time><span>第一作者论文 <strong><a href="https://arxiv.org/abs/2509.22307" target="_blank" rel="noopener">VeloxSeg</a></strong> 获 ICLR 2026 录用。</span></li>
             <li><time>2024.03</time><span>第一作者论文 <strong><a href="https://doi.org/10.1007/978-3-031-72111-3_30" target="_blank" rel="noopener">H2ASeg</a></strong> 获 MICCAI 2024 前 11% 提前录用。</span></li>
           </ul>
         </section>
 
+        <section id="education" class="section reveal-item">
+          <div class="section-heading">
+            <h2>🎓 教育背景</h2>
+          </div>
+          <div class="timeline">
+            <article class="timeline-item">
+              <div class="timeline-date">2025.09–2028.06</div>
+              <div>
+                <h3>中国科学技术大学（推免）</h3>
+                <p>合肥，信息与通信工程硕士，预计 2028 年 6 月毕业。</p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <div class="timeline-date">2021.09–2025.06</div>
+              <div>
+                <h3><a href="https://www.hitsz.edu.cn/" target="_blank" rel="noopener">哈尔滨工业大学（深圳）</a></h3>
+                <p>数据科学与大数据技术本科，数学类，GPA 3.728 / 4，综合排名 17 / 172，前 10%。</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
         <section id="experience" class="section reveal-item">
           <div class="section-heading">
-            <h2>💼 实习经历</h2>
+            <h2>💼 业界实习经历</h2>
           </div>
-          <h3 class="internship-company">北京人形机器人创新中心 X-Humanoid，UBTECH</h3>
-          <p class="internship-meta"><span>大模型算法实习生</span> <span>具身智能世界模型算法团队</span> <span>北京</span> <span>2025.11 至 2026.11</span></p>
-          <h4><a href="https://jinplu.github.io/WRBench/" target="_blank" rel="noopener">WRBench：视频世界模型的离屏状态评测</a> <span>2026.02 至 2026.07</span></h4>
+          <h3 class="internship-company">北京人形机器人创新中心（X-Humanoid，UBTECH）</h3>
+          <p class="internship-meta">具身智能世界模型算法团队，大模型算法实习生<br>北京，2025.11–2026.11</p>
           <ul class="experience-details">
-            <li><strong>背景与动机：</strong>目标重新入镜后，模型能否正确还原它在画外发生的变化？主导设计“移镜再回看”基准，交叉控制相机位移和物体状态，在 25 个场景构造 100 个用例。</li>
-            <li><strong>评测方法：</strong>用 VGGT-Ω、DINOv2 和 Qwen3-VL 判断目标是否重现，再用 Qwen3.5 评估最终状态，并以人工判断验证。</li>
-            <li><strong>实验发现：</strong>评测 23 个模型的 9,600 段视频，发现参考视频与几何缓存提高了重现率，但未改善最终状态准确率。</li>
+            <li><strong>视频生成：</strong>独立负责相机可控视频生成原型的开发，完成多源视频处理、轨迹估计、模型训练与对比实验。</li>
+            <li><strong>世界模型评测：</strong>主导 <a href="#wrbench">WRBench</a> 的基准设计、评测系统开发与实验分析，论文获 AAAI 2027 主会录用。</li>
+            <li><strong>具身智能：</strong>参与 <a href="#vla-trace">VLA-Trace</a> 的模型表征分析与干预实验设计，合作论文发表于 EMNLP 2026 主会。</li>
           </ul>
-          <h4><a href="https://aclanthology.org/2026.emnlp-main.2076/" target="_blank" rel="noopener">VLA-Trace：具身模型的表征与行为分析</a> <span>2026.03 至 2026.06</span></h4>
-          <ul class="experience-details">
-            <li><strong>表征分析：</strong>参与设计表征探针与注意力干预实验，检验模型内部可解码的视觉信息是否影响机器人的闭环动作决策。</li>
-          </ul>
-          <h4><a href="https://arxiv.org/abs/2605.15153" target="_blank" rel="noopener">Pelican-Unify 1.0：具身多模态训练数据处理</a> <span>2025.11 至 2026.06</span></h4>
-          <ul class="experience-details">
-            <li><strong>数据工程：</strong>负责清洗和处理多源具身数据，支持未来视频与机器人动作的联合生成训练。</li>
-          </ul>
-          <h4>相机可控视频生成：轨迹控制与场景动态 <span>2025.12 至 2026.03</span></h4>
-          <ul class="experience-details">
-            <li><strong>背景与动机：</strong>研究如何让生成视频遵循指定相机轨迹，同时保持场景中物体运动自然。</li>
-            <li><strong>技术栈与职责：</strong>独立负责数据处理和模型训练。用 ViPE 补全轨迹，移除文本中的运镜提示，在 Wan2.2-TI2V-5B 上分别实现输入端 Plücker 射线编码和逐层相对位姿注入。</li>
-            <li><strong>实验发现：</strong>目视对比发现，仿真数据下轨迹更准，真实数据下物体运动更自然。这一观察促成了 WRBench 的设计。</li>
-          </ul>
+        </section>
+
+        <section id="research" class="section reveal-item">
+          <div class="section-heading">
+            <h2>🔬 科研经历</h2>
+          </div>
+          <h3 class="research-area">视频生成与长视频建模</h3>
+          <article class="research-project" id="cat-movie">
+            <header>
+              <h4><span>[arXiv 2026，一作]</span> <a href="https://arxiv.org/abs/2611.25620" target="_blank" rel="noopener">CaT-Movie：长时多镜头视频生成与记忆管理</a></h4>
+              <span>2026.05–2026.11</span>
+            </header>
+            <ul class="experience-details">
+              <li><strong>背景与动机：</strong>长视频生成中，切镜容易丢失主体特征，反复引用历史帧又容易造成画面重复。</li>
+              <li><strong>模型架构：</strong>用 Qwen3.8-27B 和状态表规划全局分镜，跟踪角色、物体和场景变化。微调 Wan2.2-TI2V-5B，引入分镜级交叉注意力、参考帧路由稀疏注意力与锚点帧召回，不增加模型参数。</li>
+              <li><strong>数据与训练：</strong>主导构建 332.8 小时的 <a href="https://huggingface.co/datasets/JinPLU/CaT-Movie-Data" target="_blank" rel="noopener">CaT-Movie-Data</a>（75,461 个场景、358,302 个镜头、96,000 个训练窗口）。结合 SAM 3.1 和 VGGT-Ω 标注空间关系，完成 20.2 万镜头的 704p latent 预缓存与多机训练管线。</li>
+              <li><strong>评测结果：</strong>构建切镜门控基准 <a href="https://huggingface.co/datasets/JinPLU/CaT-MBench" target="_blank" rel="noopener">CaT-MBench</a>（122 个故事、1,012 个问答、557 条人工标注），限制重复画面带来的虚高分。5B 模型论文版以 0.597 在 8 种方法中排名第一，开源 v1.1 提升至 0.612，超过 HoloCine（0.571）和 StoryMem（0.527）。代码、权重、数据与基准均已开源。</li>
+            </ul>
+          </article>
+          <h3 class="research-area">世界模型与具身智能</h3>
+          <article class="research-project" id="wrbench">
+            <header>
+              <h4><span>[AAAI 2027，一作]</span> <a href="https://arxiv.org/abs/2606.20545" target="_blank" rel="noopener">WRBench：视频世界模型的离屏状态评测</a></h4>
+              <span>2026.02–2026.07</span>
+            </header>
+            <ul class="experience-details">
+              <li><strong>背景与动机：</strong>主导设计“移镜再回看”基准 WRBench，在 25 类场景交叉控制目标位移与状态变化，构造 100 个用例。</li>
+              <li><strong>评测方法：</strong>统一适配 4 类相机接口，用 VGGT-Ω、DINOv2 和 Qwen3-VL 判断目标能否重新观测，再用 Qwen3.5 评估位置与状态，并用人工判断验证。共评测 4 类生成范式下 23 个配置、9,600 段视频。</li>
+              <li><strong>结果：</strong>反转运镜方向会改变空间和状态一致性得分。在 2,400 组对照中，加入状态变化后，全部 23 个配置的可见空间一致性均下降，平均下降 0.130，而改变目标位置的平均降幅仅为 0.006。</li>
+              <li><strong>分析与启示：</strong>参考视频和几何缓存组最容易让目标重新入镜，但重现后的位置与状态得分未稳定领先。据此提出将离屏事件的最终状态作为独立的后训练目标，约束同一事件在不同运镜下的演化保持一致。</li>
+            </ul>
+          </article>
+          <article class="research-project" id="vla-trace">
+            <header>
+              <h4><span>[EMNLP 2026，合作]</span> <a href="https://aclanthology.org/2026.emnlp-main.2076/" target="_blank" rel="noopener">VLA-Trace：具身模型表征与动作决策</a></h4>
+              <span>2026.03–2026.06</span>
+            </header>
+            <ul class="experience-details">
+              <li><strong>背景与动机：</strong>当场景保持不变、指令中的目标物体改变时，机器人会跟随新指令，还是沿用原来的动作？</li>
+              <li><strong>方法与贡献：</strong>参与设计表征分析与注意力干预实验。团队对比 π<sub>0.5</sub> 与 OpenVLA，逐层阻断特定注意力连接，结合闭环执行结果，追踪视觉和语言信息如何影响动作生成。</li>
+              <li><strong>结果：</strong>π<sub>0.5</sub> 的动作生成主要依赖视觉信息，OpenVLA 同时依赖视觉和指令信息。仅替换指令中的目标物体时，模型仍常按原场景执行，说明跟踪到目标并不保证能按新指令切换目标。</li>
+            </ul>
+          </article>
+          <h3 class="research-area">高效视觉模型与医学影像</h3>
+          <article class="research-project" id="veloxseg">
+            <header>
+              <h4><span>[ICLR 2026，一作]</span> <a href="https://arxiv.org/abs/2509.22307" target="_blank" rel="noopener">VeloxSeg：轻量级三维医学分割与知识蒸馏</a></h4>
+              <span>约 2025.11 结束</span>
+            </header>
+            <ul class="experience-details">
+              <li><strong>轻量化设计：</strong>基于 Johnson-Lindenstrauss 引理设计 3D 分组卷积和成对窗口注意力。1.66M 参数模型的 GPU 吞吐量达基线的 11 倍，推理显存用量降至基线的 1/24。</li>
+              <li><strong>知识蒸馏：</strong>提出 Gram 矩阵空间解耦蒸馏，AutoPET-II Dice 提升 2.80 个百分点，未增加推理开销。</li>
+            </ul>
+          </article>
         </section>
 
         <section id="publications" class="section reveal-item">
@@ -192,11 +233,11 @@
                 <a class="metric-link" href="https://scholar.google.com/citations?user=wnc_GPkAAAAJ&amp;hl=en" target="_blank" rel="noopener">
                   <img src="https://img.shields.io/badge/citations-239-blue?logo=google-scholar&amp;logoColor=white&amp;style=flat-square" alt="Google Scholar citations: 239">
                 </a>
-                <span class="citation-stats">h-index 6 · i10-index 5</span>
+                <span class="citation-stats">h-index 6, i10-index 5</span>
               </p>
               <div class="pub-filter-tabs" role="toolbar" aria-label="论文筛选">
                 <button class="pub-filter-tab is-active" type="button" data-pub-filter="all">全部</button>
-                <button class="pub-filter-tab" type="button" data-pub-filter="first">第一作者</button>
+                <button class="pub-filter-tab" type="button" data-pub-filter="first">一作及共一</button>
                 <button class="pub-filter-tab" type="button" data-pub-filter="video">视频与世界模型</button>
                 <button class="pub-filter-tab" type="button" data-pub-filter="embodied">具身智能</button>
                 <button class="pub-filter-tab" type="button" data-pub-filter="medical">医学与三维</button>
@@ -231,7 +272,7 @@
                       <span class="badge badge-period">2026.12</span>
                     </div>
                     <h3><a href="https://arxiv.org/abs/2606.20545" target="_blank" rel="noopener">Current World Models Lack a Persistent State Core</a></h3>
-                    <p class="authors"><strong>J. Lu</strong>, D. Zhu, H. Shi, L. Cai, G. Tang, Y. Chen, X. Ren, J. Cao, D. Tang, Y. Zhang, Y. Dai, X. Ju†.</p>
+                    <p class="authors"><strong>J. Lu*</strong>, D. Zhu*, H. Shi, L. Cai, G. Tang, Y. Chen, X. Ren, J. Cao, D. Tang, Y. Zhang, Y. Dai, X. Ju†.</p>
                     <div class="pub-metrics" aria-label="论文指标">
                       <a class="metric-link" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=wnc_GPkAAAAJ&amp;pagesize=100&amp;citation_for_view=wnc_GPkAAAAJ:YsMSGLbcyi4C" target="_blank" rel="noopener">
                         <img src="https://img.shields.io/badge/citations-30-blue?logo=google-scholar&amp;logoColor=white&amp;style=flat-square" alt="Google Scholar citations: 30">
@@ -243,12 +284,8 @@
                         <img src="https://img.shields.io/github/stars/JinPLu/WRBench?style=flat-square&amp;label=Stars&amp;color=405e8e" alt="GitHub stars">
                       </a>
                     </div>
-                    <ul class="pub-summary" aria-label="论文摘要">
-                      <li><strong>问题：</strong>视频生成模型究竟是在模拟持续演化的世界，还是仅按视角渲染画面？当镜头移开再回来时，目标在离屏期间是否沿原事件继续演化？</li>
-                      <li><strong>方法：</strong>设计 2×2 位移/状态事件套件（25 场景家族、100 用例），统一适配 4 类相机接口并覆盖 4 类视图合成范式（23 配置、9,600 视频），以 VGGT-Ω、DINOv2、Qwen3-VL 重现门控与 Qwen3.5 正反问句概率构建全开源门控评测链，以人工判断验证（Spearman ρ 0.54–0.71）。</li>
-                      <li><strong>发现：</strong>反转运镜方向会扰动事件演化，状态变化导致全部 23 个配置可见空间一致性下降；参考视频与几何缓存虽大幅提高重现率，却未转化为更高终点正确率，Wan-Fun 扩参与升级主要改善可见质量而非持久状态。</li>
-                    </ul>
                     <div class="pub-links">
+                      <a href="#wrbench">研究详情</a>
                       <a href="https://arxiv.org/abs/2606.20545" target="_blank" rel="noopener">论文</a>
                       <a href="https://jinplu.github.io/WRBench/" target="_blank" rel="noopener">项目主页</a>
                       <a href="https://github.com/JinPLu/WRBench" target="_blank" rel="noopener">代码</a>
@@ -295,12 +332,8 @@
                         <img src="https://img.shields.io/github/stars/JinPLu/CaT-Movie?style=flat-square&amp;label=Stars&amp;color=405e8e" alt="GitHub stars">
                       </a>
                     </div>
-                    <ul class="pub-summary" aria-label="论文摘要">
-                      <li><strong>问题：</strong>长视频逐镜生成易遗忘主体身份，滑窗生成易跨窗漂移，而基于相似帧检索的记忆机制会诱发画面复读（copy-paste）。</li>
-                      <li><strong>方法：</strong>解耦设计“全局故事板规划器 + 5B 局部窗口渲染器”，以 Qwen3.8-27B 配合确定性状态表维护角色、物体、场景与服饰演进；无新增参数微调 Wan2.2-TI2V-5B，引入分镜级 Cross-Attention、参考帧路由稀疏注意力与锚点帧召回。</li>
-                      <li><strong>结果：</strong>构建 332.8 小时、35.8 万镜头影视数据集 <em>CaT-Movie-Data</em>（结合 SAM 3.1 掩码与 VGGT-Ω 深度标注空间关系）、20.2 万镜头 704p latent 预缓存与切镜门控基准 <em>CaT-MBench</em>，5B 模型在 8 种方法中取得论文版 <strong>0.597</strong> 最高分，开源 v1.1 进一步提升至 <strong>0.612</strong>（Establish 0.468 → 0.629，Object 0.497 → 0.564），显著超越 14B 基线 HoloCine（0.571）与 StoryMem（0.527）。</li>
-                    </ul>
                     <div class="pub-links">
+                      <a href="#cat-movie">研究详情</a>
                       <a href="https://arxiv.org/abs/2611.25620" target="_blank" rel="noopener">论文</a>
                       <a href="https://jinplu.github.io/CaT-Movie/" target="_blank" rel="noopener">项目主页</a>
                       <a href="https://github.com/JinPLu/CaT-Movie" target="_blank" rel="noopener">代码</a>
@@ -362,12 +395,8 @@
                         <img src="https://img.shields.io/badge/dynamic/json?style=flat-square&amp;label=HF%20votes&amp;query=upvotes&amp;url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fpapers%2F2605.30117&amp;color=405e8e" alt="Hugging Face votes">
                       </a>
                     </div>
-                    <ul class="pub-summary" aria-label="论文摘要">
-                      <li><strong>问题：</strong>VLA 模型内部表征如何转化为最终决策与闭环执行行为？</li>
-                      <li><strong>方法：</strong>在 π<sub>0.5</sub> 与 OpenVLA 上结合表征分析、因果注意力干预与行为探针进行全链路诊断。</li>
-                      <li><strong>发现：</strong>揭示了不同 VLA 架构的适配模式与动作路由规律，并定位细粒度语义指令遵循的局限。</li>
-                    </ul>
                     <div class="pub-links">
+                      <a href="#vla-trace">研究详情</a>
                       <a href="https://aclanthology.org/2026.emnlp-main.2076/" target="_blank" rel="noopener">论文 (EMNLP)</a>
                       <a href="https://arxiv.org/abs/2605.30117" target="_blank" rel="noopener">arXiv</a>
                       <a href="assets/papers/vlatrace-framework.pdf" target="_blank" rel="noopener">原图</a>
@@ -400,7 +429,7 @@
                       <span class="badge badge-role">合作作者</span>
                       <span class="badge badge-period">2026.05</span>
                     </div>
-                    <h3><a href="https://arxiv.org/abs/2605.15153" target="_blank" rel="noopener">Pelican-Unify 1.0: A Unified Embodied Intelligence Model</a></h3>
+                    <h3><a href="https://arxiv.org/abs/2605.15153" target="_blank" rel="noopener">Pelican-Unify 1.0: A Unified Embodied Intelligence Model for Understanding, Reasoning, Imagination and Action</a></h3>
                     <p class="authors">Y. Zhang, Y. Chen, C. Liu, ..., <strong>J. Lu</strong>, ..., X. Ju.</p>
                     <div class="pub-metrics" aria-label="论文指标">
                       <a class="metric-link" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=wnc_GPkAAAAJ&amp;pagesize=100&amp;citation_for_view=wnc_GPkAAAAJ:eQOLeE2rZwMC" target="_blank" rel="noopener">
@@ -472,12 +501,8 @@
                         <img src="https://img.shields.io/github/stars/JinPLu/VeloxSeg?style=flat-square&amp;label=Stars&amp;color=405e8e" alt="GitHub stars">
                       </a>
                     </div>
-                    <ul class="pub-summary" aria-label="论文摘要">
-                      <li><strong>问题：</strong>如何在极小参数与算力预算下，兼顾三维多模态病灶细节表征与高吞吐推理效率？</li>
-                      <li><strong>方法：</strong>基于 Johnson-Lindenstrauss 引理设计 3D 分组卷积并结合成对窗口注意力，提出基于通道 Gram 矩阵的空间解耦知识蒸馏（SDKT），将自监督重建纹理先验迁移至分割网络。</li>
-                      <li><strong>结果：</strong>以 1.66M 参数实现 GPU 吞吐达基线 <strong>11×</strong>、推理显存降至 <strong>1/24</strong>，并在零推理开销下使 AutoPET-II Dice 提升 2.80 个百分点。</li>
-                    </ul>
                     <div class="pub-links">
+                      <a href="#veloxseg">研究详情</a>
                       <a href="https://arxiv.org/abs/2509.22307" target="_blank" rel="noopener">论文</a>
                       <a href="https://github.com/JinPLu/VeloxSeg" target="_blank" rel="noopener">代码</a>
                       <a href="assets/papers/veloxseg-overview.pdf" target="_blank" rel="noopener">原图</a>
@@ -505,7 +530,7 @@
                   </a>
                   <div class="pub-body">
                     <div class="pub-meta">
-                      <span class="badge badge-role">第一作者</span>
+                      <span class="badge badge-role">共同第一作者</span>
                       <span class="badge badge-period">2025.09</span>
                     </div>
                     <h3><a href="https://arxiv.org/abs/2509.06467" target="_blank" rel="noopener">Does DINOv3 Set a New Medical Vision Standard?</a></h3>
@@ -596,8 +621,8 @@
                 <h3>其他医学视觉合作论文</h3>
                 <ul>
                   <li>
-                    <a href="https://doi.org/10.1016/j.media.2025.103631" target="_blank" rel="noopener">AttriMIL: Revisiting Attention-based Multiple Instance Learning for Whole-slide Pathological Image Classification</a>
-                    <span class="additional-authors">L. Cai, S. Huang, Y. Zhang, <strong>J. Lu</strong>, Y. Zhang. · 第四作者</span>
+                    <a href="https://doi.org/10.1016/j.media.2025.103631" target="_blank" rel="noopener">AttriMIL: Revisiting Attention-based Multiple Instance Learning for Whole-slide Pathological Image Classification from a Perspective of Instance Attributes</a>
+                    <span class="additional-authors">L. Cai, S. Huang, Y. Zhang, <strong>J. Lu</strong>, Y. Zhang. / 第四作者</span>
                     <div class="pub-metrics" aria-label="论文指标">
                       <a class="metric-link" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=wnc_GPkAAAAJ&amp;pagesize=100&amp;citation_for_view=wnc_GPkAAAAJ:d1gkVwhDpl0C" target="_blank" rel="noopener">
                         <img src="https://img.shields.io/badge/citations-77-blue?logo=google-scholar&amp;logoColor=white&amp;style=flat-square" alt="Google Scholar citations: 77">
@@ -606,11 +631,11 @@
                         <img src="https://img.shields.io/github/stars/MedCAI/AttriMIL?style=flat-square&amp;label=Stars&amp;color=405e8e" alt="GitHub stars">
                       </a>
                     </div>
-                    <span>Medical Image Analysis 2025 · 合作作者。从实例属性视角重构全切片病理图像的多示例学习，通过多分支属性评分与空间/排序约束提升切片分类及病灶定位精度。</span>
+                    <span>Medical Image Analysis 2025。从实例属性视角重构全切片病理图像的多示例学习，通过多分支属性评分与空间/排序约束提升切片分类及病灶定位精度。</span>
                   </li>
                   <li>
                     <a href="https://www.bmva.org/bmvc/2025/papers/paper-1061.pdf" target="_blank" rel="noopener">IPGPhormer: Interpretable Pathology Graph-Transformer for Survival Analysis</a>
-                    <span class="additional-authors">G. Tang, S. Jiang, <strong>J. Lu</strong>, L. Cai, Y. Zhang. · 第三作者</span>
+                    <span class="additional-authors">G. Tang, S. Jiang, <strong>J. Lu</strong>, L. Cai, Y. Zhang. / 第三作者</span>
                     <div class="pub-metrics" aria-label="论文指标">
                       <a class="metric-link" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=wnc_GPkAAAAJ&amp;pagesize=100&amp;citation_for_view=wnc_GPkAAAAJ:qjMakFHDy7sC" target="_blank" rel="noopener">
                         <img src="https://img.shields.io/badge/citations-2-blue?logo=google-scholar&amp;logoColor=white&amp;style=flat-square" alt="Google Scholar citations: 2">
@@ -619,17 +644,17 @@
                         <img src="https://img.shields.io/github/stars/35tang/IPGPhormer?style=flat-square&amp;label=Stars&amp;color=405e8e" alt="GitHub stars">
                       </a>
                     </div>
-                    <span>BMVC 2025（<a href="https://arxiv.org/abs/2508.12381" target="_blank" rel="noopener">arXiv</a>）· 合作作者。参与基于可解释图 Transformer 的病理生存分析建模。</span>
+                    <span>BMVC 2025（<a href="https://arxiv.org/abs/2508.12381" target="_blank" rel="noopener">arXiv</a>）。参与基于可解释图 Transformer 的病理生存分析建模。</span>
                   </li>
                   <li>
                     <a href="https://arxiv.org/abs/2309.05446" target="_blank" rel="noopener">A Localization-to-Segmentation Framework for Automatic Tumor Segmentation in Whole-Body PET/CT Images</a>
-                    <span class="additional-authors">L. Cai, J. Huang, Z. Zhu, <strong>J. Lu</strong>, Y. Zhang. · 第四作者</span>
+                    <span class="additional-authors">L. Cai, J. Huang, Z. Zhu, <strong>J. Lu</strong>, Y. Zhang. / 第四作者</span>
                     <div class="pub-metrics" aria-label="论文指标">
                       <a class="metric-link" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=wnc_GPkAAAAJ&amp;pagesize=100&amp;citation_for_view=wnc_GPkAAAAJ:UeHWp8X0CEIC" target="_blank" rel="noopener">
                         <img src="https://img.shields.io/badge/citations-6-blue?logo=google-scholar&amp;logoColor=white&amp;style=flat-square" alt="Google Scholar citations: 6">
                       </a>
                     </div>
-                    <span>arXiv 2023 · 合作作者。参与全身 PET/CT 肿瘤自动分割的定位到分割级联框架研究。</span>
+                    <span>arXiv 2023。参与全身 PET/CT 肿瘤自动分割的定位到分割级联框架研究。</span>
                   </li>
                 </ul>
               </div>
@@ -639,6 +664,20 @@
           <p class="full-list-link">
             → <a href="https://scholar.google.com/citations?user=wnc_GPkAAAAJ&amp;hl=en" target="_blank" rel="noopener">查看 Google Scholar 完整论文列表</a>
           </p>
+        </section>
+
+        <section id="skills" class="section reveal-item">
+          <div class="section-heading">
+            <h2>🛠️ 专业技能</h2>
+          </div>
+          <dl class="skill-list">
+            <div><dt>编程与框架</dt><dd>Python、PyTorch、DeepSpeed ZeRO（分布式训练）、vLLM（大模型推理）</dd></div>
+            <div><dt>视频生成</dt><dd>扩散模型、流匹配（Flow Matching）、Wan2.2 全参数微调、相机位姿控制</dd></div>
+            <div><dt>长视频建模</dt><dd>跨镜头记忆管理、参考帧检索、交叉注意力、稀疏注意力</dd></div>
+            <div><dt>视频数据处理</dt><dd>镜头切分、SAM 3.1 分割、VGGT-Ω 深度估计、ViPE 相机轨迹估计、潜变量预缓存</dd></div>
+            <div><dt>模型评测</dt><dd>视频生成基准设计、VLM 自动评分、人工盲评与评分校准、表征探针与注意力干预</dd></div>
+            <div><dt>训练基础设施</dt><dd>多机训练、GPU 资源调度与任务监控（自研开源工具 <a href="https://github.com/JinPLu/ServerPilot" target="_blank" rel="noopener">ServerPilot</a>）</dd></div>
+          </dl>
         </section>
 
         <section id="tools" class="section open-source-section reveal-item" aria-labelledby="tools-heading">
@@ -709,28 +748,6 @@
           <p class="full-list-link">
             → <a href="https://github.com/JinPLu?tab=repositories" target="_blank" rel="noopener">前往 GitHub 查看更多项目 <span class="sr-only">（在新标签页打开）</span></a>
           </p>
-        </section>
-
-        <section id="education" class="section reveal-item">
-          <div class="section-heading">
-            <h2>🎓 教育背景</h2>
-          </div>
-          <div class="timeline">
-            <article class="timeline-item">
-              <div class="timeline-date">2025.09 - 2028.06</div>
-              <div>
-                <h3>中国科学技术大学（推免）</h3>
-                <p>信息与通信工程硕士，预计 2028 年 6 月毕业。</p>
-              </div>
-            </article>
-            <article class="timeline-item">
-              <div class="timeline-date">2021.09 - 2025.06</div>
-              <div>
-                <h3><a href="https://www.hitsz.edu.cn/" target="_blank" rel="noopener">哈尔滨工业大学（深圳）</a></h3>
-                <p>数据科学与大数据技术本科，数学类，GPA 3.728 / 4，综合排名 17 / 172，前 10%。</p>
-              </div>
-            </article>
-          </div>
         </section>
 
         <section id="service" class="section">

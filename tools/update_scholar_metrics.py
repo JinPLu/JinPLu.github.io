@@ -106,7 +106,7 @@ def update_profile_badge(homepage_html: str, metrics: ScholarMetrics) -> tuple[s
         r'<img src=")https://img\.shields\.io/badge/citations-\d+-blue\?'
         r'logo=google-scholar&amp;logoColor=white&amp;style=flat-square'
         r'(" alt="Google Scholar citations: )\d+(">\s*</a>\s*'
-        r'<span class="citation-stats">h-index )\d+( · i10-index )\d+(</span>)',
+        r'<span class="citation-stats">h-index )\d+(, i10-index )\d+(</span>)',
         flags=re.S,
     )
 
