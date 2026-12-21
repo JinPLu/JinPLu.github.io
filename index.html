@@ -19,7 +19,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <link rel="stylesheet" href="assets/css/styles.css?v=20261221-research">
+    <link rel="stylesheet" href="assets/css/styles.css?v=20261221-home">
   </head>
   <body>
     <header class="site-header" id="site-header">
@@ -40,12 +40,10 @@
         <div class="nav-links" id="primary-navigation">
           <a href="#about">About</a>
           <a href="#news">News</a>
+          <a href="#experience">Experience</a>
+          <a href="#publications">Publications</a>
+          <a href="#tools">Projects</a>
           <a href="#education">Education</a>
-          <a href="#experience">Industry</a>
-          <a href="#research">Research</a>
-          <a href="#publications">Papers</a>
-          <a href="#skills">Skills</a>
-          <a href="#tools">Tools</a>
           <a href="#visitors">Visitors</a>
         </div>
       </nav>
@@ -114,10 +112,35 @@
         <section id="about" class="section about-section">
           <h2>👨‍🎓 About Me</h2>
           <div class="about-copy">
-            <p>I’m an M.S. student in Information and Communication Engineering at the <a href="https://www.ustc.edu.cn/">University of Science and Technology of China</a>, graduating in June 2028. I study <strong>video generation and world models</strong>, with interests in cross-shot consistency, camera control, pre-training and reinforcement learning for video models.</p>
-            <p>In <a href="#cat-movie">CaT-Movie</a>, I study how to preserve character identity across cuts. In <a href="#wrbench">WRBench</a>, I test whether objects continue to change while out of view. I’m first or co-first author of <a href="#publications">five papers and preprints</a>, including work at AAAI, ICLR and MICCAI.</p>
-            <p class="current-focus">I’m <strong>available immediately</strong> for <strong>full-time research internships in video generation and embodied foundation models</strong>. I also welcome research collaborations. View my <a href="docs/jinpeng-lu-cv-en.pdf" target="_blank" rel="noopener">English CV</a> / <a href="docs/jinpeng-lu-cv-cn.pdf" target="_blank" rel="noopener">Chinese CV</a> or <a href="mailto:jinplu@mail.ustc.edu.cn">email me</a>.</p>
+            <p>
+              I am an M.S. student in Information and Communication Engineering at the
+              <a href="https://www.ustc.edu.cn/" target="_blank" rel="noopener">University of Science and Technology of China</a>,
+              enrolled in 2025, and received my B.S. in Data Science and Big Data Technology, ranking in the top 10%, from
+              <a href="https://www.hitsz.edu.cn/" target="_blank" rel="noopener">Harbin Institute of Technology, Shenzhen</a>.
+            </p>
+            <p>
+              My research specializes in <strong>video generation and world models</strong>, focusing on long multi-shot consistency, context and memory management, camera-controlled dynamics, and diagnostic benchmarks. I also extend this line of work to <strong>embodied multimodal understanding and generation</strong>, covering VLM/VLA internal representation and attention diagnostics, multi-source data pipelines, and unified video-action generation.
+            </p>
+            <p>
+              As first author, I proposed <a href="https://jinplu.github.io/CaT-Movie/" target="_blank" rel="noopener">CaT-Movie</a> with <a href="https://huggingface.co/datasets/JinPLU/CaT-MBench" target="_blank" rel="noopener">CaT-MBench</a> and <a href="https://jinplu.github.io/WRBench/" target="_blank" rel="noopener">WRBench</a>, accepted to the AAAI 2027 Main Track, and published VeloxSeg at ICLR 2026 and H2ASeg at MICCAI 2024 as an early top-11% acceptance. At X-Humanoid, I led camera-controlled video generation and video world model benchmarking. My collaborative work also appears at EMNLP 2026 and in <em>Medical Image Analysis</em> 2025.
+            </p>
+            <p class="current-focus">I am <strong>available immediately</strong> for <strong>full-time research internships in video generation and embodied foundation models</strong> across pre-training, post-training/RL, and evaluation, and warmly welcome research collaborations. View my <a href="docs/jinpeng-lu-cv-en.pdf" target="_blank" rel="noopener">English CV</a> / <a href="docs/jinpeng-lu-cv-cn.pdf" target="_blank" rel="noopener">Chinese CV</a> or <a href="mailto:jinplu@mail.ustc.edu.cn">email me</a>.</p>
           </div>
+
+          <ul class="quick-facts" aria-label="Research interests">
+            <li>
+              <strong>Video &amp; World Models</strong>
+              <span>Long multi-shot video generation, context/memory management, camera-controlled dynamics, and diagnostic world-model evaluation in CaT-Movie and WRBench.</span>
+            </li>
+            <li>
+              <strong>Embodied AI &amp; VLA Analysis</strong>
+              <span>VLM/VLA representation probing and causal attention-intervention diagnostics, multi-source data curation, and unified video-action generation in VLA-Trace and Pelican-Unify 1.0.</span>
+            </li>
+            <li>
+              <strong>Efficient 3D Representation</strong>
+              <span>Compact 3D perception via JL-guided grouped convolutions, paired-window cross-modal attention, and Gram-matrix spatially decoupled distillation in VeloxSeg and H2ASeg.</span>
+            </li>
+          </ul>
         </section>
 
         <section id="news" class="section reveal-item">
@@ -135,93 +158,28 @@
           </ul>
         </section>
 
-        <section id="education" class="section reveal-item">
-          <div class="section-heading">
-            <h2>🎓 Education</h2>
-          </div>
-          <div class="timeline">
-            <article class="timeline-item">
-              <div class="timeline-date">2025.09–2028.06</div>
-              <div>
-                <h3>University of Science and Technology of China</h3>
-                <p>M.S. in Information and Communication Engineering, Hefei. Admitted by recommendation. Expected June 2028.</p>
-              </div>
-            </article>
-            <article class="timeline-item">
-              <div class="timeline-date">2021.09–2025.06</div>
-              <div>
-                <h3><a href="https://www.hitsz.edu.cn/" target="_blank" rel="noopener">Harbin Institute of Technology, Shenzhen</a></h3>
-                <p>B.S. in Data Science and Big Data Technology, Mathematics discipline. GPA 3.728 / 4, ranked 17/172 (top 10%).</p>
-              </div>
-            </article>
-          </div>
-        </section>
-
         <section id="experience" class="section reveal-item">
           <div class="section-heading">
-            <h2>💼 Industry Experience</h2>
+            <h2>💼 Internship Experience</h2>
           </div>
-          <h3 class="internship-company">Beijing Innovation Center of Humanoid Robotics (X-Humanoid, UBTECH)</h3>
-          <p class="internship-meta">Large Model Algorithm Intern, Embodied World Model Team<br>Beijing, Nov 2025–Nov 2026</p>
+          <h3 class="internship-company">Beijing Innovation Center of Humanoid Robotics (X-Humanoid), UBTECH</h3>
+          <p class="internship-meta"><span>Large Model Algorithm Intern</span> <span>Embodied World Model Team</span> <span>Beijing</span> <span>Nov 2025 – Nov 2026</span></p>
+          <h4><a href="https://jinplu.github.io/WRBench/" target="_blank" rel="noopener">WRBench: Off-Screen State Tracking in Video World Models</a> <span>Feb. to Jul. 2026</span></h4>
           <ul class="experience-details">
-            <li><strong>Video generation: </strong>Independently developed a camera-controlled video prototype from pose estimation to model training.</li>
-            <li><strong>World models: </strong>Led <a href="#wrbench">WRBench</a> design, evaluation infrastructure and analysis. Accepted to the AAAI 2027 Main Track.</li>
-            <li><strong>Embodied AI: </strong>Co-designed representation analyses and interventions for <a href="#vla-trace">VLA-Trace</a>, published at EMNLP 2026.</li>
+            <li><strong>Motivation.</strong> Can a video model track changes while an object is out of view? Led the design of 100 tests across 25 scene families by varying object displacement and state changes.</li>
+            <li><strong>Evaluation.</strong> Checked visibility with VGGT-Ω, DINOv2 and Qwen3-VL, then scored final states with Qwen3.5.</li>
+            <li><strong>Findings.</strong> Across 9,600 videos from 23 model configurations in four families, reference videos and geometry caches improved target reappearance rates but did not consistently lead on position and state accuracy.</li>
           </ul>
-        </section>
-
-        <section id="research" class="section reveal-item">
-          <div class="section-heading">
-            <h2>🔬 Research Experience</h2>
-          </div>
-          <h3 class="research-area">Video Generation and Long-Form Modeling</h3>
-          <article class="research-project" id="cat-movie">
-            <header>
-              <h4><span>[arXiv 2026, First Author]</span> <a href="https://arxiv.org/abs/2611.25620" target="_blank" rel="noopener">CaT-Movie: Long Multi-Shot Video Generation</a></h4>
-              <span>May–Nov 2026</span>
-            </header>
-            <ul class="experience-details">
-              <li><strong>Motivation:</strong> Preserve character identity across cuts without copying prior frames.</li>
-              <li><strong>Architecture:</strong> Tracked scene and character states with Qwen3.8-27B and a state table. Fine-tuned Wan2.2-TI2V-5B with shot-wise cross-attention, reference-routed sparse attention and anchor-frame recall without adding parameters.</li>
-              <li><strong>Data and training:</strong> Led development of <a href="https://huggingface.co/datasets/JinPLU/CaT-Movie-Data" target="_blank" rel="noopener">CaT-Movie-Data</a> (332.8 hours, 75,461 scenes, 358,302 shots, 96,000 windows). Used SAM 3.1 and VGGT-Ω for spatial annotations, cached 704p latents for 202K shots and built a multi-node training pipeline.</li>
-              <li><strong>Results:</strong> Built <a href="https://huggingface.co/datasets/JinPLU/CaT-MBench" target="_blank" rel="noopener">CaT-MBench</a> (122 stories, 1,012 questions, 557 human labels) to penalize frame copying across cuts. The 5B model ranked first of eight methods at 0.597. Version 1.1 reached 0.612, ahead of HoloCine (0.571) and StoryMem (0.527). Released code, weights, data and benchmark.</li>
-            </ul>
-          </article>
-          <h3 class="research-area">World Models and Embodied AI</h3>
-          <article class="research-project" id="wrbench">
-            <header>
-              <h4><span>[AAAI 2027, First Author]</span> <a href="https://arxiv.org/abs/2606.20545" target="_blank" rel="noopener">WRBench: Off-Screen State Tracking in Video World Models</a></h4>
-              <span>Feb–Jul 2026</span>
-            </header>
-            <ul class="experience-details">
-              <li><strong>Motivation:</strong> Designed WRBench to test off-screen events across 25 scene families and 100 relocation and state-change cases.</li>
-              <li><strong>Evaluation:</strong> Mapped camera controls to four interfaces. Used VGGT-Ω, DINOv2 and Qwen3-VL to gate re-observation, then Qwen3.5 to score position and state. Evaluated 9,600 videos across 23 configurations and four generation paradigms.</li>
-              <li><strong>Results:</strong> Reversing pan direction shifted spatial and state scores. Across 2,400 matched groups, state changes reduced visible spatial consistency in all 23 configurations (mean drop 0.130 versus 0.006 for relocation).</li>
-              <li><strong>Implications:</strong> Source videos and geometry caches led on re-observation rates but not consistently on endpoint scores. Proposed training for correct final states across camera paths.</li>
-            </ul>
-          </article>
-          <article class="research-project" id="vla-trace">
-            <header>
-              <h4><span>[EMNLP 2026, Co-author]</span> <a href="https://aclanthology.org/2026.emnlp-main.2076/" target="_blank" rel="noopener">VLA-Trace: From Representations to Actions</a></h4>
-              <span>Mar–Jun 2026</span>
-            </header>
-            <ul class="experience-details">
-              <li><strong>Motivation:</strong> When only the target object in an instruction changes, does the robot switch targets or repeat its original action?</li>
-              <li><strong>Contribution:</strong> Co-designed representation analyses and attention interventions. The team selectively blocked attention connections across layers and examined closed-loop behavior in π<sub>0.5</sub> and OpenVLA.</li>
-              <li><strong>Results:</strong> π<sub>0.5</sub> relied primarily on visual inputs for action generation. OpenVLA relied on both vision and the prompt. Changing the named object alone did not reliably redirect the robot to the new target.</li>
-            </ul>
-          </article>
-          <h3 class="research-area">Efficient Vision Models and Medical Imaging</h3>
-          <article class="research-project" id="veloxseg">
-            <header>
-              <h4><span>[ICLR 2026, First Author]</span> <a href="https://arxiv.org/abs/2509.22307" target="_blank" rel="noopener">VeloxSeg: Efficient 3D Medical Segmentation</a></h4>
-              <span>Ended around Nov 2025</span>
-            </header>
-            <ul class="experience-details">
-              <li><strong>Efficient architecture:</strong> Designed VeloxSeg (1.66M parameters) with Johnson–Lindenstrauss guided 3D grouped convolutions and paired-window attention, achieving 11 times the baseline GPU throughput with 1/24 of its inference memory.</li>
-              <li><strong>Distillation:</strong> Spatially decoupled Gram-matrix distillation raised AutoPET-II Dice by 2.80 points at no extra inference cost.</li>
-            </ul>
-          </article>
+          <h4><a href="https://aclanthology.org/2026.emnlp-main.2076/" target="_blank" rel="noopener">VLA-Trace: From Representations to Robot Actions</a> <span>Mar. to Jun. 2026</span></h4>
+          <ul class="experience-details">
+            <li><strong>Representation analysis.</strong> Co-designed probes and attention interventions to test how visual features affect robot actions.</li>
+          </ul>
+          <h4>Camera-Controlled Video Generation <span>Dec. 2025 to Mar. 2026</span></h4>
+          <ul class="experience-details">
+            <li><strong>Motivation.</strong> Tested how to follow a specified camera path while preserving natural object motion.</li>
+            <li><strong>Tools and responsibilities.</strong> Independently handled data preparation and training. Estimated poses with ViPE, removed camera cues from captions and implemented Plücker ray inputs and layer-wise relative pose conditioning in Wan2.2-TI2V-5B.</li>
+            <li><strong>Findings.</strong> Visual comparisons showed better camera tracking but less natural motion with synthetic data. Real footage showed the opposite trade-off. This motivated WRBench.</li>
+          </ul>
         </section>
 
         <section id="publications" class="section reveal-item">
@@ -272,7 +230,7 @@
                       <span class="badge badge-period">2026.12</span>
                     </div>
                     <h3><a href="https://arxiv.org/abs/2606.20545" target="_blank" rel="noopener">Current World Models Lack a Persistent State Core</a></h3>
-                    <p class="authors"><strong>J. Lu*</strong>, D. Zhu*, H. Shi, L. Cai, G. Tang, Y. Chen, X. Ren, J. Cao, D. Tang, Y. Zhang, Y. Dai, X. Ju†.</p>
+                    <p class="authors"><strong>J. Lu</strong>, D. Zhu, H. Shi, L. Cai, G. Tang, Y. Chen, X. Ren, J. Cao, D. Tang, Y. Zhang, Y. Dai, X. Ju†.</p>
                     <div class="pub-metrics" aria-label="Paper metrics">
                       <a class="metric-link" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=wnc_GPkAAAAJ&amp;pagesize=100&amp;citation_for_view=wnc_GPkAAAAJ:YsMSGLbcyi4C" target="_blank" rel="noopener">
                         <img src="https://img.shields.io/badge/citations-30-blue?logo=google-scholar&amp;logoColor=white&amp;style=flat-square" alt="Google Scholar citations: 30">
@@ -284,8 +242,12 @@
                         <img src="https://img.shields.io/github/stars/JinPLu/WRBench?style=flat-square&amp;label=Stars&amp;color=405e8e" alt="GitHub stars">
                       </a>
                     </div>
+                    <ul class="pub-summary" aria-label="Project summary">
+                      <li><strong>Question:</strong> Do video generators simulate a persistent evolving world or merely render views—when the camera looks away and returns, do out-of-view events continue unfolding to the right endpoint?</li>
+                      <li><strong>Approach:</strong> Evaluates 23 model configurations and 9,600 videos across a 2×2 relocation/state suite (25 scene families, 100 cases), 4 native camera interfaces, and 4 view-synthesis paradigms using an open-weight gated chain (VGGT-Ω, DINOv2, Qwen3-VL re-observation gating, Qwen3.5 bidirectional probing) validated against human judgments (Spearman ρ 0.54–0.71).</li>
+                      <li><strong>Finding:</strong> Reversing yaw leaks into event evolution, state changes lower visible spatial consistency across all 23 configurations, source-video and geometry-cache access gains do not transfer to endpoint correctness, and Wan-Fun upgrades mainly improve visible quality over persistent state.</li>
+                    </ul>
                     <div class="pub-links">
-                      <a href="#wrbench">Research details</a>
                       <a href="https://arxiv.org/abs/2606.20545" target="_blank" rel="noopener">Paper</a>
                       <a href="https://jinplu.github.io/WRBench/" target="_blank" rel="noopener">Project</a>
                       <a href="https://github.com/JinPLu/WRBench" target="_blank" rel="noopener">Code</a>
@@ -332,8 +294,12 @@
                         <img src="https://img.shields.io/github/stars/JinPLu/CaT-Movie?style=flat-square&amp;label=Stars&amp;color=405e8e" alt="GitHub stars">
                       </a>
                     </div>
+                    <ul class="pub-summary" aria-label="Project summary">
+                      <li><strong>Problem:</strong> Per-shot models forget subject identity across cuts, sliding windows drift over boundaries, and similarity-based memory induces copy-paste framing.</li>
+                      <li><strong>Approach:</strong> Decouples generation into a training-free Global Storyboard Planner (Qwen3.8-27B + deterministic state registry) and a 5B Local Renderer fine-tuned from Wan2.2-TI2V-5B without new parameters using shot-wise cross-attention, reference-routed sparse attention, and anchor-frame recall.</li>
+                      <li><strong>Result:</strong> Releases 332.8h, 358K-shot <em>CaT-Movie-Data</em> (annotated with SAM 3.1 masks and VGGT-Ω depth for spatial relations), 202K-shot 704p latent caches, and cut-gated <em>CaT-MBench</em>, reaching the highest paper average of <strong>0.597</strong> across 8 methods and <strong>0.612</strong> in open-source v1.1 (Establish 0.468 → 0.629, Object 0.497 → 0.564), surpassing 14B HoloCine (0.571) and StoryMem (0.527).</li>
+                    </ul>
                     <div class="pub-links">
-                      <a href="#cat-movie">Research details</a>
                       <a href="https://arxiv.org/abs/2611.25620" target="_blank" rel="noopener">Paper</a>
                       <a href="https://jinplu.github.io/CaT-Movie/" target="_blank" rel="noopener">Project</a>
                       <a href="https://github.com/JinPLu/CaT-Movie" target="_blank" rel="noopener">Code</a>
@@ -395,8 +361,12 @@
                         <img src="https://img.shields.io/badge/dynamic/json?style=flat-square&amp;label=HF%20votes&amp;query=upvotes&amp;url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fpapers%2F2605.30117&amp;color=405e8e" alt="Hugging Face votes">
                       </a>
                     </div>
+                    <ul class="pub-summary" aria-label="Project summary">
+                      <li><strong>Question:</strong> How do internal VLA representations translate into decisions and rollout behavior?</li>
+                      <li><strong>Approach:</strong> VLA-Trace combines representation analysis, causal attention interventions, and behavioral probes across π<sub>0.5</sub> and OpenVLA.</li>
+                      <li><strong>Finding:</strong> The study identifies distinct adaptation and action-routing patterns, while revealing limits in fine-grained semantic following.</li>
+                    </ul>
                     <div class="pub-links">
-                      <a href="#vla-trace">Research details</a>
                       <a href="https://aclanthology.org/2026.emnlp-main.2076/" target="_blank" rel="noopener">Paper (EMNLP)</a>
                       <a href="https://arxiv.org/abs/2605.30117" target="_blank" rel="noopener">arXiv</a>
                       <a href="assets/papers/vlatrace-framework.pdf" target="_blank" rel="noopener">Source Figure</a>
@@ -429,7 +399,7 @@
                       <span class="badge badge-role">Co-author</span>
                       <span class="badge badge-period">2026.05</span>
                     </div>
-                    <h3><a href="https://arxiv.org/abs/2605.15153" target="_blank" rel="noopener">Pelican-Unify 1.0: A Unified Embodied Intelligence Model for Understanding, Reasoning, Imagination and Action</a></h3>
+                    <h3><a href="https://arxiv.org/abs/2605.15153" target="_blank" rel="noopener">Pelican-Unify 1.0: A Unified Embodied Intelligence Model</a></h3>
                     <p class="authors">Y. Zhang, Y. Chen, C. Liu, ..., <strong>J. Lu</strong>, ..., X. Ju.</p>
                     <div class="pub-metrics" aria-label="Paper metrics">
                       <a class="metric-link" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=wnc_GPkAAAAJ&amp;pagesize=100&amp;citation_for_view=wnc_GPkAAAAJ:eQOLeE2rZwMC" target="_blank" rel="noopener">
@@ -501,8 +471,12 @@
                         <img src="https://img.shields.io/github/stars/JinPLu/VeloxSeg?style=flat-square&amp;label=Stars&amp;color=405e8e" alt="GitHub stars">
                       </a>
                     </div>
+                    <ul class="pub-summary" aria-label="Project summary">
+                      <li><strong>Task:</strong> Preserve fine-grained 3D multimodal segmentation quality while achieving high inference throughput under a tight parameter budget.</li>
+                      <li><strong>Method:</strong> Combines Johnson–Lindenstrauss guided 3D grouped convolutions with paired-window cross-modal attention and Gram-matrix spatially decoupled knowledge transfer (SDKT) from self-supervised texture teachers.</li>
+                      <li><strong>Result:</strong> Delivers <strong>11×</strong> GPU throughput and <strong>1/24</strong> inference memory over baselines at 1.66M parameters, lifting AutoPET-II Dice by 2.80 points at zero extra inference cost.</li>
+                    </ul>
                     <div class="pub-links">
-                      <a href="#veloxseg">Research details</a>
                       <a href="https://arxiv.org/abs/2509.22307" target="_blank" rel="noopener">Paper</a>
                       <a href="https://github.com/JinPLu/VeloxSeg" target="_blank" rel="noopener">Code</a>
                       <a href="assets/papers/veloxseg-overview.pdf" target="_blank" rel="noopener">Source Figure</a>
@@ -621,7 +595,7 @@
                 <h3>Additional Medical AI Publications</h3>
                 <ul>
                   <li>
-                    <a href="https://doi.org/10.1016/j.media.2025.103631" target="_blank" rel="noopener">AttriMIL: Revisiting Attention-based Multiple Instance Learning for Whole-slide Pathological Image Classification from a Perspective of Instance Attributes</a>
+                    <a href="https://doi.org/10.1016/j.media.2025.103631" target="_blank" rel="noopener">AttriMIL: Revisiting Attention-based Multiple Instance Learning for Whole-slide Pathological Image Classification</a>
                     <span class="additional-authors">L. Cai, S. Huang, Y. Zhang, <strong>J. Lu</strong>, Y. Zhang. / 4th author</span>
                     <div class="pub-metrics" aria-label="Paper metrics">
                       <a class="metric-link" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=wnc_GPkAAAAJ&amp;pagesize=100&amp;citation_for_view=wnc_GPkAAAAJ:d1gkVwhDpl0C" target="_blank" rel="noopener">
@@ -664,20 +638,6 @@
           <p class="full-list-link">
             → <a href="https://scholar.google.com/citations?user=wnc_GPkAAAAJ&amp;hl=en" target="_blank" rel="noopener">Full List of Publications</a>
           </p>
-        </section>
-
-        <section id="skills" class="section reveal-item">
-          <div class="section-heading">
-            <h2>🛠️ Technical Skills</h2>
-          </div>
-          <dl class="skill-list">
-            <div><dt>Programming</dt><dd>Python, PyTorch, DeepSpeed ZeRO (distributed training), vLLM (LLM inference)</dd></div>
-            <div><dt>Video Generation</dt><dd>Diffusion, flow matching, full fine-tuning of Wan2.2, camera pose conditioning</dd></div>
-            <div><dt>Long-Form Video</dt><dd>Cross-shot memory, reference frame retrieval, cross-attention, sparse attention</dd></div>
-            <div><dt>Video Processing</dt><dd>Shot detection, SAM 3.1 segmentation, VGGT-Ω depth estimation, ViPE pose estimation, latent caching</dd></div>
-            <div><dt>Model Evaluation</dt><dd>Benchmark design, VLM scoring, human calibration, probing, attention interventions</dd></div>
-            <div><dt>Infrastructure</dt><dd>Multi-node training, GPU scheduling and job monitoring with <a href="https://github.com/JinPLu/ServerPilot" target="_blank" rel="noopener">ServerPilot</a> (open source)</dd></div>
-          </dl>
         </section>
 
         <section id="tools" class="section open-source-section reveal-item" aria-labelledby="tools-heading">
@@ -748,6 +708,42 @@
           <p class="full-list-link">
             → <a href="https://github.com/JinPLu?tab=repositories" target="_blank" rel="noopener">More on GitHub <span class="sr-only">(opens in a new tab)</span></a>
           </p>
+        </section>
+
+        <section id="education" class="section reveal-item">
+          <div class="section-heading">
+            <h2>🎓 Education</h2>
+          </div>
+          <div class="timeline">
+            <article class="timeline-item">
+              <div class="timeline-date">2025.09 - 2028.06</div>
+              <div>
+                <h3>University of Science and Technology of China</h3>
+                <p>M.S. in Information and Communication Engineering. Expected graduation: June 2028.</p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <div class="timeline-date">2021.09 - 2025.06</div>
+              <div>
+                <h3><a href="https://www.hitsz.edu.cn/" target="_blank" rel="noopener">Harbin Institute of Technology, Shenzhen</a></h3>
+                <p>B.S. in Data Science and Big Data Technology, Mathematics discipline. GPA 3.728 / 4, ranking 17 / 172.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="skills" class="section reveal-item">
+          <div class="section-heading">
+            <h2>🛠️ Technical Skills</h2>
+          </div>
+          <dl class="skill-list">
+            <div><dt>Programming</dt><dd>Python, PyTorch, DeepSpeed ZeRO (distributed training), vLLM (LLM inference)</dd></div>
+            <div><dt>Video Generation</dt><dd>Diffusion, flow matching, full fine-tuning of Wan2.2, camera pose conditioning</dd></div>
+            <div><dt>Long-Form Video</dt><dd>Cross-shot memory, reference frame retrieval, cross-attention, sparse attention</dd></div>
+            <div><dt>Video Processing</dt><dd>Shot detection, SAM 3.1 segmentation, VGGT-Ω depth estimation, ViPE pose estimation, latent caching</dd></div>
+            <div><dt>Model Evaluation</dt><dd>Benchmark design, VLM scoring, human calibration, probing, attention interventions</dd></div>
+            <div><dt>Infrastructure</dt><dd>Multi-node training, GPU scheduling and job monitoring with <a href="https://github.com/JinPLu/ServerPilot" target="_blank" rel="noopener">ServerPilot</a> (open source)</dd></div>
+          </dl>
         </section>
 
         <section id="service" class="section">
